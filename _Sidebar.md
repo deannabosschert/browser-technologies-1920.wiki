@@ -12,7 +12,7 @@
 * * Custom fonts
 * * Color && colorblindness
 * * Mouse/trackpad
-* * Broadband
+* * [Broadband](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#broadband)
 * * JavaScript
 * * Cookies
 * * localStorage
