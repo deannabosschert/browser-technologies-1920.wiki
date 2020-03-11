@@ -9,7 +9,7 @@ Hierin beschrijf ik wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * [Procesverslag](https://github.com/deannabosschert/web-app-from-scratch-1920/wiki/Logboek)
 
 ## &#9881;&#128221; Documentatie
-* [Research accessibility](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)?
+* [Research](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)
 * [Tech](https://github.com/deannabosschert/template/wiki/tech): wat is [iets uit de techstack]?
 * [Aantekeningen colleges](https://github.com/deannabosschert/web-app-from-scratch-1920/wiki/Aantekeningen-colleges)
 * [Techstack](https://github.com/deannabosschert/web-app-from-scratch-1920/wiki/techstack): waar deze app uit bestaat qua techstack
