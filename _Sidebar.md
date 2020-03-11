@@ -7,7 +7,19 @@
 * [Procesverslag](https://github.com/deannabosschert/browser-technologies-1920/wiki/Logboek)
 
 ## &#9881;&#128221; Documentatie
-* [Research](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)
+* [Progressive Enhancement](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)
+* * Images
+* * Custom fonts
+* * Color && colorblindness
+* * Mouse/trackpad
+* * Broadband
+* * JavaScript
+* * Cookies
+* * localStorage
+* [Feature Detection](https://github.com/deannabosschert/browser-technologies-1920/wiki/featuredetection)
+* [Notifications](https://github.com/deannabosschert/browser-technologies-1920/wiki/notifications)
+
+
 * [Tech](https://github.com/deannabosschert/browser-technologies-1920/wiki/tech)
 * [Aantekeningen colleges](https://github.com/deannabosschert/browser-technologies-1920/wiki/Aantekeningen-colleges)
 * [&#128451; Techstack](https://github.com/deannabosschert/browser-technologies-1920/wiki/techstack)
