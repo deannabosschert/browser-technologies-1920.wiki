@@ -7,10 +7,17 @@
   <summary><strong>Table of Contents</strong></summary>
 
 <!-- toc -->
-### Leerdoelen
-- [〽️ Server side rendering](#---server-side-rendering)
-- [❌ Service Worker](#--service-worker)
-- [❌ Critical Render Path](#--critical-render-path)
+## Leerdoelen
+- ### [〽️ Browser Technologies](#---browser-technologies)
+    + [Core functionaliteit](#student-kan-de-core-functionaliteit-van-een-use-case-doorgronden)
+    + [Toegankelijkheid](#toegankelijkheid--de-user-experience-is-goed)
+    + [Readme](#readme-met-een-probleemdefinitie--hoe-het-probleem-is-opgelost-en-een-beschrijving-van-de-code)
+- ### [〽️ Progressive Enhancement](#---progressive-enhancement)
+    + [Uitleggen](#student-kan-uitleggen-wat-progressive-enhancement-is)
+    + [Toepassen](#student-laat-zien-hoe-progressive-enhancement-toe-te-passen-in-web-development)
+- ### [〽️ Feature Detection](#---feature-detection)
+    + [Uitleggen](#student-kan-uitleggen-wat-feature-detection-is)
+    + [Toepassen](#student-laat-zien-hoe-feature-detection-kan-worden-toegepast-in-web-development)
 
 <!-- tocstop -->
 
@@ -31,28 +38,51 @@
 </details>
 
 
-# 〽️ Server side rendering
+# 〽️ Browser Technologies
+> Browser Technologies onderzocht en geïmplementeerd als enhancement zodat alle gebruikers, met alle browsers, in iedere context minimaal de basic functionaliteit te zien/horen/voelen krijgen 
+
+### Student kan de core functionaliteit van een use case doorgronden
+- ❓ Student heeft de core functionality van een use case goed begrepen. Er is een wireflow en/of breakdown-schets gemaakt. 
+- ❓🤓In het ontwerp zijn met pseudo-code de belangrijkste problemen aangegeven of beschreven.
+
+### Toegankelijkheid: De user experience is goed
+- ❓ De leesbaarheidsregels zijn toegepast, contrast en kleuren kloppen. De website is toetsenbordvriendelijk. Er is aantoonbaar getest.
+- ❓🤓Verschillende toegankelijkheidsprincipes zijn uitbundig onderzocht, getest en verbeterd. De website heeft een gebruiksvriendelijke interface, met gebruikmaking van affordance en feedback op de interactieve elementen. 
+
+### Readme met een probleemdefinitie, hoe het probleem is opgelost en een beschrijving van de code
+- ✅ De Readme is goed geschreven. De opbouw van de tekst is logisch, met een duidelijke kop en een staart. 
+De core functionaliteit wordt duidelijk uitgelegd. De functional/reliable, usable en pleasurable laag zijn beschreven. Hoe PE is toegepast is duidelijk uitgelegd.  Gebruikte features zijn beschreven en met behulp van bronnen onderzocht.
+- ✅🤓 Deze tekst is heel prettig om te lezen. Er zijn meerdere functionele voorbeelden gebruikt om het probleem te beschrijven en om de code uit te leggen. Jij kan heel goed schrijven, met een mooie opbouw. 
+
+
+***
+
+
+# 〽️ Progressive Enhancement
+> Het web is voor iedereen. Geleerd over wat Progressive enhancement is en hoe dit toe te passen.
+
+### Student kan uitleggen wat Progressive enhancement is
+- ✅ Student begrijpt de principes van Progressive Enhancement en hoe je dit kan toepassen. Student gebruikt goede voorbeelden om de principes uit te leggen. 
+
+### Student laat zien hoe Progressive Enhancement toe te passen in Web Development
+- ❓ De demo is keurig opgebouwd in 3 lagen, volgens het principe van PE. HTML werkt goed zonder JS (en CSS) en is goed semantisch. Er zijn nog enkele (kleine) issues in de code. 
+- ❓🤓Het principe van PE is heel goed in code uitgevoerd. Deze code kan morgen live en daar kun je €50 per uur voor vragen.
+
+***
+
+
+# 〽️ Feature Detection
+> Wat laat je zien als een browser of gebruiker 'enhancement' niet kan tonen of zien? Hoe doe je Feature Detection en wat doe je als een techniek niet werkt?
+
+### Student kan uitleggen wat Feature detection is.
+- ✅ Student begrijpt de principes van Feature Detection en hoe je dit kan toepassen.  Student kan voorbeelden noemen van hoe Feature detection werkt en wat fallback is. 
+
+### Student laat zien hoe Feature Detection kan worden toegepast in Web Development
+- ❓ De verschillende functionaliteiten worden getoond als een browser een gebruikte feature niet ondersteunt. Feature Detection ontbreekt op sommige plekken waardoor error zouden kunnen ontstaan in (oude) browsers. Er zijn nog enkele (kleine) issues in de code die verbeterd kunnen worden. 
+- ❓🤓Er zijn nauwelijks tot geen issues in de code te vinden. De functionaliteiten zijn in detail uitgewerkt, met feature detection en fallbacks. Er is goed getest en goede code geschreven die het doet in 'alle' browsers.
+
+***
+
 ![groenebal](https://media.tenor.com/images/0654487856adee7ac9d5650ee9596f06/tenor.gif) 
-
-- ✅Je snapt het verschil tussen client side en server side renderen
-- ✅Je kan server side rendering toepassen voor het tonen van data uit een API	
-- ❌De applicatie kan zonder dat JavaScript in de browser aanstaat minimaal een overzichtspagina en detailpagina's tonen	
-- ❌🤓Er zijn extra functionaliteiten server-side uitgewerkt; code wordt al/dan niet met een virtual dom gedeeld op de client en de server; met client side JavaScript is de applicatie progressively enhanced
-
-
-# ❌ Service Worker
-- ❌ Je begrijpt hoe een Service Worker werkt en kan deze in jouw applicatie op een nuttige wijze implementeren.	
-- ❌Er is een Service Worker geïmplementeerd; Enkele statische bestanden worden gecached en geserveerd door de Service Worker	
-- ❌🤓De applicatie werkt (gedeeltelijk) offline en geeft hiermee een 'instant' gevoel aan de gebruiker; het is voor de gebruiker steeds duidelijk of de applicatie een offline of online state heeft
-
-# ❌ Critical Render Path
-- ❌ Je begrijpt hoe de critical render path werkt, en hoe je deze kan optimaliseren
-- ❌ Er zijn enkele voor de hand liggende optimalisaties doorgevoerd om de critical render path te optimaliseren en hiermee de runtime en/of perceived performance.
-- ❌ Je begrijpt wat de termen; First view, Repeat view, Perceived performance, Image loading, Runtime performance en Time to first byte betekenen en kan ze op jouw werk toepassen.	
-- ❌🤓Er is dusdanig veel moeite in het optimaliseren van de critical render path gestopt dat de applicatie perfecte scores haalt in de audit tools; Er is voorbij gegaan aan de opdracht
-
-
-
-
 
 
