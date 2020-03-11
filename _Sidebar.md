@@ -8,7 +8,7 @@
 
 ## &#9881;&#128221; Documentatie
 * [Progressive Enhancement](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)
-* * Images
+* * [Images](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#color)
 * * Custom fonts
 * * Color && colorblindness
 * * Mouse/trackpad
