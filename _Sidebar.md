@@ -7,7 +7,7 @@
 * [Procesverslag](https://github.com/deannabosschert/browser-technologies-1920/wiki/Logboek)
 
 ## &#9881;&#128221; Documentatie
-* [Research](https://github.com/deannabosschert/browser-technologies-1920/wiki/tech)
+* [Research](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)
 * [Tech](https://github.com/deannabosschert/browser-technologies-1920/wiki/tech)
 * [Aantekeningen colleges](https://github.com/deannabosschert/browser-technologies-1920/wiki/Aantekeningen-colleges)
 * [&#128451; Techstack](https://github.com/deannabosschert/browser-technologies-1920/wiki/techstack)
