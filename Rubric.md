@@ -34,7 +34,7 @@
 
 - ❌: nog niet voldoende 
 
-- _🤓: 'Goed': criteria voor nerds dus!_ 
+- 🤓: _'Goed': criteria voor nerds dus!_ 
 </details>
 
 
