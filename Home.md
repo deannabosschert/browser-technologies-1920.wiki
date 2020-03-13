@@ -23,8 +23,6 @@ Hierin beschrijf ik wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * [💬Notifications](https://github.com/deannabosschert/browser-technologies-1920/wiki/notifications)
 
 ## &#9881;&#128221; Documentatie
-* [Research](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)
-
 * [Tech(stack)](https://github.com/deannabosschert/template/wiki/tech): wat is [iets uit de techstack]?
 * [Aantekeningen colleges](https://github.com/deannabosschert/browser-technologies-1920/wiki/Aantekeningen-colleges)
 
