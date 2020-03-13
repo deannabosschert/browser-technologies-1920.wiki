@@ -1,6 +1,20 @@
 # Browser Technologies
 https://paper.dropbox.com/doc/Browser-Technologies--Av_uQdjiqcRsZggwerhYZ4bMAQ-50ZfpC3HZzBvfGffC3PLb
 
+***
+## * ⛲ Progressive Enhancement *
+
+***
+
+# Images
+# Custom fonts
+# Color && Colorblindness
+# Mouse/trackpad
+# Broadband
+# Javascript
+# Cookies
+# LocalStorage
+
 # Color
 ## Examples: graphs, maps, titles and games
 ## Desktop
