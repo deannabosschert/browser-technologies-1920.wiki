@@ -51,8 +51,8 @@ Je krijgt 2 features van de 8
 - Twee features gedocumenteerd in wiki.
 - Wiki volledig ingericht en deels ingevuld.
 - Weekly Geek: Sanne 't Hooft over Interactie.
-- [ ] Lezen: [Everyone has JavaScript, right? by Stuart Langridge](https://kryogenix.org/code/browser/everyonehasjs.html).
-- [ ] Lezen: [The Web I Want by Chris James](https://dev.to/quii/the-web-i-want-43o).
+- Gelezen: [Everyone has JavaScript, right? by Stuart Langridge](https://kryogenix.org/code/browser/everyonehasjs.html).
+- Gelezen: [The Web I Want by Chris James](https://dev.to/quii/the-web-i-want-43o).
 
 
 
@@ -88,22 +88,26 @@ Laat je website voorlezen door een screenreader.
 </details>
 
 - [ ] Progressive Enhancement toepassen op WAFS
-- [ ] De 8 features testen
-- [ ] Testen met screen reader
-- [ ] Testen op verschillende browsers
-- [ ] Documenteren in Readme
-- [ ] Lezen: [Understanding Progressive Enhancement by Aaron Gustafson](https://alistapart.com/article/understandingprogressiveenhancement)
+- Halve dag aan medische bezoekjes
+- Gelezen: [Understanding Progressive Enhancement by Aaron Gustafson](https://alistapart.com/article/understandingprogressiveenhancement)
 
 
 
 
 ## Vrijdag
-> Feedbackgesprekken + Bowlen!
-- [ ] Gelezen [artikel](https://alistapart.com/article/understandingprogressiveenhancement) bespreken
-- [ ] Feedbackgesprek
+> ~Feedbackgesprekken + Bowlen!~
+- [x] Boodschappen voor m'n opa en oma doen
+- [ ] Gelezen [artikel](https://alistapart.com/article/understandingprogressiveenhancement) documenteren
+- ~[ ] Feedbackgesprek~
+- [ ] De 8 features volledig documenteren
+- [ ] Documenteren in Readme
+
+
 
 ## Zaterdag
-
+- [ ] De 8 features testen
+- [ ] Testen met screen reader
+- [ ] Testen op verschillende browsers
 
 
 ## Zondag
@@ -116,7 +120,7 @@ Laat je website voorlezen door een screenreader.
 
 
 <details>
-  <summary><strong>Opdracht 2.1 - Breek het web</strong></summary>
+  <summary><strong>Opdracht 2.1 - </strong></summary>
 </details>
 
 - [ ] todo
@@ -152,7 +156,7 @@ Laat je website voorlezen door een screenreader.
 
 
 <details>
-  <summary><strong>Opdracht 3.1 - Breek het web</strong></summary>
+  <summary><strong>Opdracht 3.1 -</strong></summary>
 </details>
 
 - [ ] todo
