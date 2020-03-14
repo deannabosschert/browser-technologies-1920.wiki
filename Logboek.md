@@ -1,6 +1,7 @@
 # &#128467; Logboek
 
 # Week 1
+Het web is voor iedereen. Leren over Progressive enhancement en kennismaken met testen en het device lab.
 
 ## Woensdag
 > Introductie, [College](https://github.com/cmda-minor-web/browser-technologies-1920/blob/master/slides/BT1920%20College%20Les1%20-%20Progressive%20Enhancement.pdf) over Progressive enhancement + [briefing opdracht 1.1](https://github.com/cmda-minor-web/browser-technologies-1920/blob/master/Opdracht1.1.md)
@@ -114,59 +115,120 @@ Laat je website voorlezen door een screenreader.
 
 
 # Week 2
+Wat laat je zien als een browser of gebruiker een 'enhancement' niet kan tonen of zien? Hoe doe je Feature Detection en wat doe je als een techniek niet werkt of wordt ondersteund?
+
 
 ## Woensdag
-> [College]() Feature detect + Briefing [opdracht 2]()	
+> [College](https://github.com/cmda-minor-web/browser-technologies-1920/blob/master) Feature detect + Briefing [opdracht 2](https://github.com/cmda-minor-web/browser-technologies-1920/blob/master/Opdracht2.md)	
 
 
 <details>
-  <summary><strong>Opdracht 2.1 - </strong></summary>
+  <summary><strong>Opdracht 2 - Progressive Enhanced Browser Technology </strong></summary>
+## Opdracht 2 - Progressive Enhanced Browser Technology
+Maak een demo op basis van een use case. Zorg dat alle gebruikers, met alle browsers, in iedere context minimaal de core functionaliteit te zien/horen/voelen krijgen. Bouw je demo in 3 lagen, volgens het principe van Progressive Enhancement. Gebruik als enhanced feature een (hippe, innovatieve, vooruitstrevende) Browser Technologie die je gaat onderzoeken op functionaliteit, toegankelijkheid en (browser) ondersteuning. Beschrijf de feature(s)/Browser Technologies, welke browser de feature(s) wel/niet ondersteunen, en de accessibility issues die zijn onderzocht.
+
+### Doel van deze opdracht
+Het doel van deze opdracht is te leren hoe je een online interactieve toepassing zo kan maken met behulp van _Progressive Enhancement_ en _Feature Detection_ dat deze het altijd doet ...
+
+
+### Uitleg
+Maak een demo op basis van een use case. Zorg dat alle gebruikers, met alle browsers, in iedere context minimaal de _core functionaliteit_ te zien/horen/voelen krijgen en maximaal een hele goede UX.
+
+Bouw je demo in 3 lagen, volgens het principe van _Progressive Enhancement_.
+
+Gebruik als enhancement een (innovatieve, vooruitstrevende, onbekende, nieuwe) [Browser Technologie](https://platform.html5.org) die je gaat onderzoeken op functionaliteit, toegankelijkheid en (browser) ondersteuning. Je onderzoekt hoe je verschillende _features_ door verschillende browsers worden ondersteund en hoe je voor goede fallback kan zorgen. Test de _features_ op verschillende browsers en het Device Lab. Polyfills en NPM is niet toegestaan.
+
+Gebruik [html5test.com](https://html5test.com), [css3test.com](http://css3test.com) en [kangax.github.io/compat-table/es6/](https://kangax.github.io/compat-table/es6/)
+
+### Werkwijze
+Schets eerst een wireflow en/of breakdown-schets met hoe de demo moet gaan werken en hoe het eruit komt te zien. Bepaal de functional/reliable, usable en pleasurable laag.
+- Onderzoek voor de functional/reliable laag naar semantische HTML elementen
+- Kijk voor de usable laag naar design patterns die je zou kunnen toepassen
+- De meest 'enhanced' versie is super vet, gaaf en h-e-l-e-maal te leuk om te gebruiken … Dit is de pleasurable laag.
+
+### Use Cases
+<!-- INTERFACE, JS, FORMULIEREN	 -->
+1.	Ik wil een enquete kunnen invullen over ... , met verschillende antwoord mogelijkheden. Als ik de enquete niet afkrijg, wil ik later weer verder gaan met waar ik ben gebleven.
+2.	Ik wil mijn eigen t-shirt-met-nerdy-tekst kunnen ontwerpen, printen, opslaan, en een volgende keer dat ik de site bezoek kunnen gebruiken.
+3.
+<!-- NETWERK, NOTIFICATIES	 -->
+1.	Ik wil tijdens een college aan studenten een poll kunnen voorleggen met over-de-streep stellingen en de resultaten meteen laten zien.
+2.	Ik wil de scores of tijden van een sportwedstrijd kunnen bijhouden tijdens de wedstrijd en opslaan en doorsturen.
+3. Ik wil een notificatie krijgen als mijn favoriete sportteam heeft gescoord tijdens een wedstrijd, en ik wil een reactie kunnen schrijven bij de melding.
+<!-- DEVICE APIS, COMPLEX INTERFACE	 -->
+1.	Ik wil de routebeschrijving van mijn huis tot aan het Device Lab stap voor stap kunnen zien.
+2.	Ik wil een serie foto's van mijn wintersport vakantie kunnen bekijken, ik wil nieuwe foto's aan de serie kunnen toevoegen en een selectie in een carousel kunnen bekijken.
+
+
+### Criteria
+- De code staat in een repository op GitHub
+- Er is een Readme toegevoegd met daarin beschreven:
+  - Een (wireflow) schets van de functionaliteit met een beschrijving van de core functionality. Geef ook aan wat de  functional/reliable, usable en pleasurable laag.
+  - een beschrijving van de feature(s)/Browser Technologies
+  - welke browser de feature(s) wel/niet ondersteunen
+  - een beschrijving van de accessibility issues die zijn onderzocht
+- De demo is opgebouwd in 3 lagen, volgens het principe van Progressive Enhancement
+- De user experience van de demo is goed
+  - de leesbaarheidsregels zijn toegepast, contrast en kleuren kloppen
+  - het heeft een gebruiksvriendelijke interface, met gebruikmaking van affordance en feedback op de interactieve elementen
+  - met meest 'enhanced' versie is super vet, gaaf en h-e-l-e-maal te leuk om te gebruiken
+- Student kan de Basic functionaliteit van een use case doorgronden
+- Student kan uitleggen wat Progressive Enhancement en Feature Detectie is en hoe dit toe te passen in Web Development
 </details>
 
-- [ ] todo
-- [ ] todo
+*Ochtend*
+- [ ] Lezen: [HTML: The Inaccessible Parts](https://daverupert.com/2020/02/html-the-inaccessible-parts/)
+- [ ] Lezen: [Accessibility Through Semantic HTML by Laura Kalbag](https://24ways.org/2017/accessibility-through-semantic-html/)
+- [ ] Beide documenteren
+
+*Middag*
+- [ ] Maak een v1-versie van één van de bovenstaande use cases
+- [ ] Documenteer die shit
+- [ ] Test die shit
+- [ ] Itereer
+- [ ] Iets met/zonder Weekly Nerd
 
 ## Donderdag
-> [College]() Feature detect + Briefing [opdracht 2]()	
+> [College](https://github.com/cmda-minor-web/browser-technologies-1920/blob/master): Over Browsers
 
+*Ochtend*
+- [ ] Lezen: [The Role of Enhancement in Web Design by Raluca Budiu / Nielsen Norman Group](https://www.nngroup.com/articles/enhancement/)
+- [ ] Lezen: [The accessibility mindset by Eric Eggert](https://24ways.org/2015/the-accessibility-mindset/)
+- [ ] Beide documenteren
 
-<details>
-  <summary><strong>Opdracht 2.1 - Breek het web</strong></summary>
-</details>
-
-- [ ] todo
-- [ ] todo
+*Middag*
+- [ ] Aan de use case werken
 
 
 ## Vrijdag
 > Feedbackgesprekken
-- [ ] todo
-- [ ] todo
+- [ ] Feedbackgesprek voorbereiden
 
 ## Zaterdag
 
 
-
 ## Zondag
 
+
 # Week 3
+Deze week werken we verder aan opdracht 2
 
 ## Woensdag
-> [College]() Notificaties + werken aan de opdracht
+> [College](https://github.com/cmda-minor-web/browser-technologies-1920/blob/master): Over Notificaties + werken aan de opdracht
 
+*Ochtend*
+- [ ] Lezen: [Progressive Enhancement and Data Visualizations by Chris Coyier](https://css-tricks.com/progressive-enhancement-data-visualizations/)
+- [ ] Lezen: [Make the Web Work For Everyone by Justin Crawford, Chris Mills, Ali Spivak] (https://hacks.mozilla.org/2016/07/make-the-web-work-for-everyone/)
 
-<details>
-  <summary><strong>Opdracht 3.1 -</strong></summary>
-</details>
-
-- [ ] todo
-- [ ] todo
+*Middag*
+- [ ] Werken aan de use case
 
 ## Donderdag
 > Werken aan de opdracht	
 
-- [ ] todo
-- [ ] todo
+- [ ] Use case afronden
+- [ ] Test test test test
+- [ ] Documenteer en itereer
 
 
 ## Vrijdag
