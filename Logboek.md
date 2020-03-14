@@ -100,19 +100,19 @@ Laat je website voorlezen door een screenreader.
 - [x] Boodschappen voor m'n opa en oma doen
 - [ ] Gelezen [artikel](https://alistapart.com/article/understandingprogressiveenhancement) documenteren
 - ~[ ] Feedbackgesprek~
-- [ ] De 8 features volledig documenteren
-- [ ] Documenteren in Readme
+- [x] De 8 features volledig gedocumenteerd [in deze wiki]()https://github.com/deannabosschert/browser-technologies-1920/wiki/Research/
+- [ ] Dit ook linken/documenteren in Readme
 
 
 
 ## Zaterdag
-- [ ] De 8 features testen
-- [ ] Testen met screen reader
-- [ ] Testen op verschillende browsers
-
+- Logboek ingevuld (= planning afgemaakt)
+- Readme gemaakt
 
 ## Zondag
-
+- [ ] De 8 features testen op WAFS
+- [ ] Testen met screen reader
+- [ ] Testen op verschillende browsers
 
 # Week 2
 Wat laat je zien als een browser of gebruiker een 'enhancement' niet kan tonen of zien? Hoe doe je Feature Detection en wat doe je als een techniek niet werkt of wordt ondersteund?
