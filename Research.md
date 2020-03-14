@@ -14,17 +14,43 @@ https://paper.dropbox.com/doc/Browser-Technologies--Av_uQdjiqcRsZggwerhYZ4bMAQ-5
 
 ****
 ## Best practices
-- 
+- Make use of the right formats! For each case, make a based choice; PNG, JPEG, SVG, WebP?
+- SVG is my go-to, ususally. Otherwise: PNG.
+- Keep in mind that it is OUR problem as developers if (wonky or absent) images are causing any troubles, NOT the user's!
+- Just use less images in general lol, less requests anyways.
+- Respect the Save-Data HTTP header.
+- Always use the `alt`- attributes, may always style 'em with css.
+- In terms of semantical HTML; make use of the `<img>`-tag
+- In terms of semantical CSS; make use of`background-image`
 
 
 ## Why do this?
-- 
+- Not every browser will show every image you're using!
+- Some browsers block images
+- Some plugins block images
+- Some providers make use of 'smart' adaptions
+- Support (SVG, WebP..)
+- Images won't always load (due to the CDN being down or just generally unreachable)
+- Not all users are able-visioned
 
 
 
 ## Tools:
-- 
-
+- Check if your site is still usable if you turn images off; Content settings > Don't show images
+- Afbeeldingen - Resources
+- Four years of page bloat:
+http://www.soasta.com/blog/page-bloat-2015-web-performance-monitoring/
+- The new Save-Data client hint HTTP header:
+https://developers.google.com/web/updates/2016/02/save-data
+- Google Chrome op Android komt nu ook met een image blocker:
+http://www.theverge.com/2015/12/1/9827386/google-chrome-android-data-saver-image-blocking
+- High performance images, Beautiful shouldn’t mean slow:
+http://www.slideshare.net/guypod/high-performance-images-beautiful-shouldnt-mean-slow-velocity-eu-2015
+- Styling alt (broken images): http://bitsofco.de/styling-broken-images/
+- Responsive Images, Use Cases and Documented Code Snippets to Get You Started:
+https://dev.opera.com/articles/responsive-images/
+- PNG vs. GIF vs. JPEG vs. SVG:
+http://stackoverflow.com/questions/2336522/png-vs-gif-vs-jpeg-vs-svg-when-best-to-use
 
 ***
 
