@@ -7,13 +7,52 @@ https://paper.dropbox.com/doc/Browser-Technologies--Av_uQdjiqcRsZggwerhYZ4bMAQ-5
 ***
 
 # Images
+## Examples
+
+[examples are placed here)
+
+
+****
+## Best practices
+- 
+
+
+## Why do this?
+- 
+
+
+
+## Tools:
+- 
+
+
+***
+
 # Custom fonts
+
+## Examples
+
+[examples are placed here)
+
+
+****
+## Best practices
+- 
+
+
+## Why do this?
+- 
+
+
+
+## Tools:
+- 
+
+
+***
+
+
 # Color && Colorblindness
-# Mouse/trackpad
-# Broadband
-# Javascript
-# Cookies
-# LocalStorage
 
 # Color
 ## Examples: graphs, maps, titles and games
@@ -96,6 +135,31 @@ https://paper.dropbox.com/doc/Browser-Technologies--Av_uQdjiqcRsZggwerhYZ4bMAQ-5
 - https://github.com/btholt/postcss-colorblind
 
 
+***
+
+
+# Mouse/trackpad
+
+## Examples
+
+[examples are placed here)
+
+
+****
+## Best practices
+- 
+
+
+## Why do this?
+- 
+
+
+
+## Tools:
+- 
+
+
+***
 # Broadband
 ## Examples: image loading
 ## Unsplash
@@ -152,3 +216,54 @@ The advertisement is loaded last on the page, what’s remarkable here is that t
 - [https://whatdoesmysitecost.com](https://whatdoesmysitecost.com/)
 - [https://developers.google.com/speed/pagespeed/insights/](https://developers.google.com/speed/pagespeed/insights/)
 
+
+
+# Javascript
+
+## Examples
+
+[examples are placed here)
+
+
+****
+## Best practices
+- 
+
+
+## Why do this?
+- 
+
+
+
+## Tools:
+- 
+
+
+***
+
+
+# Cookies
+
+## Examples
+
+[examples are placed here)
+
+
+****
+## Best practices
+- 
+
+
+## Why do this?
+- 
+
+
+
+## Tools:
+- 
+
+
+***
+
+
+# LocalStorage
