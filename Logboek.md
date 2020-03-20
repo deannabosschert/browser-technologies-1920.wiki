@@ -180,6 +180,7 @@ Schets eerst een wireflow en/of breakdown-schets met hoe de demo moet gaan werke
 - [ ] Lezen: [HTML: The Inaccessible Parts](https://daverupert.com/2020/02/html-the-inaccessible-parts/)
 - [ ] Lezen: [Accessibility Through Semantic HTML by Laura Kalbag](https://24ways.org/2017/accessibility-through-semantic-html/)
 - [ ] Beide documenteren
+- College gevolgd
 
 *Middag*
 - [ ] Maak een v1-versie van één van de bovenstaande use cases
@@ -196,13 +197,16 @@ Schets eerst een wireflow en/of breakdown-schets met hoe de demo moet gaan werke
 - [ ] Lezen: [The accessibility mindset by Eric Eggert](https://24ways.org/2015/the-accessibility-mindset/)
 - [ ] Beide documenteren
 
+
 *Middag*
 - [ ] Aan de use case werken
+- Geheel nieuw design gemaakt
 
 
 ## Vrijdag
 > Feedbackgesprekken
 - [ ] Feedbackgesprek voorbereiden
+- Design in CSS geprobeerd te krijgen
 
 ## Zaterdag
 
