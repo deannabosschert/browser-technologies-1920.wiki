@@ -1,10 +1,4 @@
-# Browser Technologies
-https://paper.dropbox.com/doc/Browser-Technologies--Av_uQdjiqcRsZggwerhYZ4bMAQ-50ZfpC3HZzBvfGffC3PLb
-
-***
-## * ⛲ Progressive Enhancement *
-
-***
+# * ⛲ Progressive Enhancement *
 
 # Images
 ## Examples
@@ -12,7 +6,6 @@ https://paper.dropbox.com/doc/Browser-Technologies--Av_uQdjiqcRsZggwerhYZ4bMAQ-5
 #### Amount of space images are taking up over the years
 ![visual representation of the amount of space images take up over the years](https://github.com/deannabosschert/browser-technologies-1920/blob/master/src/img/documentation/research/images/images_sizes.png)
 
-****
 ## Best practices
 - Make use of the right formats! For each case, make a based choice; PNG, JPEG, SVG, WebP?
 - SVG is my go-to, ususally. Otherwise: PNG.
@@ -21,7 +14,7 @@ https://paper.dropbox.com/doc/Browser-Technologies--Av_uQdjiqcRsZggwerhYZ4bMAQ-5
 - Respect the Save-Data HTTP header.
 - Always use the `alt`- attributes, may always style 'em with css.
 - In terms of semantical HTML; make use of the `<img>`-tag
-- In terms of semantical CSS; make use of`background-image`
+- In terms of semantical CSS; make use of `background-image`
 
 
 ## Why do this?
@@ -32,7 +25,6 @@ https://paper.dropbox.com/doc/Browser-Technologies--Av_uQdjiqcRsZggwerhYZ4bMAQ-5
 - Support (SVG, WebP..)
 - Images won't always load (due to the CDN being down or just generally unreachable)
 - Not all users are able-visioned
-
 
 
 ## Tools:
@@ -52,7 +44,7 @@ https://dev.opera.com/articles/responsive-images/
 - PNG vs. GIF vs. JPEG vs. SVG:
 http://stackoverflow.com/questions/2336522/png-vs-gif-vs-jpeg-vs-svg-when-best-to-use
 
-***
+*****
 
 # Custom fonts
 
@@ -64,7 +56,6 @@ Custom font contained the icons needed to describe the categories. Font isn't lo
 
 ![icon font missing at gemeente haarlem](https://github.com/deannabosschert/browser-technologies-1920/blob/master/src/img/documentation/research/custom_fonts/icons_font_missing_haarlem.png)
 
-****
 ## Best practices
 - Use SVG or PNG for icons
 - Don't use icon-fonts as hacks (some hacks like this might be convenient, but they're usually not the best)
@@ -89,7 +80,7 @@ Turn your custom fonts off;
 #iOS, mobile
 ![screenshot of how to turn of custom fonts for ios](https://github.com/deannabosschert/browser-technologies-1920/blob/master/src/img/documentation/research/custom_fonts/turn_fonts_off_iOS.png)
 
-***
+*****
 
 
 # Color && Colorblindness
@@ -152,7 +143,6 @@ Turn your custom fonts off;
 ![Group chat members are only distinguishable by name; the colors are too much alike](https://paper-attachments.dropbox.com/s_5BF35D1240A6D563DE719889CCC922379A8F175CC8108DCC3210A213401458E4_1583927381525_whatsApp_bw.png)
 
 
-****
 ## Best practices
 - Try to use as much as high contrast as possible so text or blocks won’t blend too much into the background
 - When graphs are displaying, be aware that a legend is usually based on color. Try to make use of patterns or shapes besides color-only as they can be distinguished too, even if the user is color blind.
@@ -176,7 +166,7 @@ Turn your custom fonts off;
 - https://github.com/btholt/postcss-colorblind
 
 
-***
+*****
 
 
 # Mouse/trackpad
@@ -186,7 +176,6 @@ Turn your custom fonts off;
 [examples are placed here)
 
 
-****
 ## Best practices
 - As always, make sure you use neat, semantic HTML so the tab order will appear logical
 - Pay attention to the correct usage of elements like `<a>`, `<button>`, `<input>`, `<select>` etc
@@ -206,7 +195,8 @@ Turn your custom fonts off;
 - Keyboard
 
 
-***
+*****
+
 # Broadband
 ## Examples: image loading
 ## Unsplash
@@ -215,12 +205,10 @@ Turn your custom fonts off;
 
 ![Surprisingly, Unsplash is [probably] first loading the originally uploaded profile picture in full size and then makes a thumbnail out of it on the spot. Then, the thumbnail is uploaded.](https://paper-attachments.dropbox.com/s_5BF35D1240A6D563DE719889CCC922379A8F175CC8108DCC3210A213401458E4_1583928303830_unsplash_profilePicture.png)
 
-****
 When you’re visiting a profile-page on Unsplash, one of the first things that’s loaded is the profile picture. What’s remarkable is that they first load the originally uploaded picture (full-size), then make a thumbnail out of it, then upload the thumbnail again. This seems to be a bit devious as it’s a bit unnecessary to load the same image twice (especially if the first image is full-size and six times as big as the thumbnail. Why not convert the profile pic to a thumbnail right away when it’s uploaded by the user of that page? Saves data, saves loading time.
 
 
 ## Metronieuws
-****
 **Placeholders**
 
 ![](https://paper-attachments.dropbox.com/s_5BF35D1240A6D563DE719889CCC922379A8F175CC8108DCC3210A213401458E4_1583928380579_metroNieuws_placeholder_1.png)
@@ -230,21 +218,19 @@ As shown, metro firstly loads the images that add value to the actual content on
 
 Advertisements
 
-![](https://paper-attachments.dropbox.com/s_5BF35D1240A6D563DE719889CCC922379A8F175CC8108DCC3210A213401458E4_1583928497648_metroNieuws_advertisement_1.png)
+![first screenshot of advertisement loading](https://paper-attachments.dropbox.com/s_5BF35D1240A6D563DE719889CCC922379A8F175CC8108DCC3210A213401458E4_1583928497648_metroNieuws_advertisement_1.png)
 
-![](https://paper-attachments.dropbox.com/s_5BF35D1240A6D563DE719889CCC922379A8F175CC8108DCC3210A213401458E4_1583928497668_metroNieuws_advertisement_2.png)
-![](https://paper-attachments.dropbox.com/s_5BF35D1240A6D563DE719889CCC922379A8F175CC8108DCC3210A213401458E4_1583928497691_metroNieuws_advertisement_3.png)
+![second screenshot of advertisement loading](https://paper-attachments.dropbox.com/s_5BF35D1240A6D563DE719889CCC922379A8F175CC8108DCC3210A213401458E4_1583928497668_metroNieuws_advertisement_2.png)
+![third screenshot of advertisement loading](https://paper-attachments.dropbox.com/s_5BF35D1240A6D563DE719889CCC922379A8F175CC8108DCC3210A213401458E4_1583928497691_metroNieuws_advertisement_3.png)
 
 
 The advertisement is loaded last on the page, what’s remarkable here is that the advertisement itself is loaded first, then the ‘info’-icon and only then the triangle on top of that.
 
-****
 ## **Best practices**
 - Keep control over what’s loaded first and thus make sure that the critical content is displayed first
 - Work with a Performance Budget
 - Know the HTML parser (recognize blocking requests)
 
-****
 ## **Why keep this in mind?**
 - Not everyone has quick internet, at least not as quick as we (probably) have during development
 - Sometimes your mobile says ‘not today’ and will only use 3G
@@ -265,7 +251,7 @@ The advertisement is loaded last on the page, what’s remarkable here is that t
 - [https://whatdoesmysitecost.com](https://whatdoesmysitecost.com/)
 - [https://developers.google.com/speed/pagespeed/insights/](https://developers.google.com/speed/pagespeed/insights/)
 
-
+*****
 
 # Javascript
 
@@ -282,7 +268,6 @@ While the website of Booking.com is somehow still usable
 ![screenshot of booking.com site with JS]()
 ![screenshot of booking.com site without JS]()
 
-****
 ## Best practices
 - Follow basic PE reason; try to make as much functionality of your website work as possible in HTML/CSS only, then enhance with JS.
 - Sometimes bugs are appearing across different browsers; fallbacks should work well enough.
@@ -301,8 +286,7 @@ While the website of Booking.com is somehow still usable
 - molily.de/javascript-failure
 
 
-***
-
+*****
 
 # Cookies
 
@@ -325,7 +309,9 @@ While the website of Booking.com is somehow still usable
 - 
 
 
-***
+*****
 
 
 # LocalStorage
+
+
