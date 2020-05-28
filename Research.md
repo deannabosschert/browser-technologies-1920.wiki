@@ -16,7 +16,6 @@
 - In terms of semantical HTML; make use of the `<img>`-tag
 - In terms of semantical CSS; make use of `background-image`
 
-
 ## Why do this?
 - Not every browser will show every image you're using!
 - Some browsers block images
@@ -61,6 +60,7 @@ Custom font contained the icons needed to describe the categories. Font isn't lo
 - Don't use icon-fonts as hacks (some hacks like this might be convenient, but they're usually not the best)
 - Make use of good font stacks
 - Make fonts optional and test your fallbacks 
+- Try to make use of web safe fonts, and/or use them as fallbacks.
 
 
 ## Why do this?
@@ -193,6 +193,7 @@ Turn your custom fonts off;
 
 ## Tools:
 - Keyboard
+- Or: head tilt!
 
 
 *****
@@ -230,6 +231,9 @@ The advertisement is loaded last on the page, what’s remarkable here is that t
 - Keep control over what’s loaded first and thus make sure that the critical content is displayed first
 - Work with a Performance Budget
 - Know the HTML parser (recognize blocking requests)
+- Give the user feedback on the progress whilst loading
+- Make use of a skeleton UI, for example
+
 
 ## **Why keep this in mind?**
 - Not everyone has quick internet, at least not as quick as we (probably) have during development
@@ -270,7 +274,11 @@ While the website of Booking.com is somehow still usable
 
 ## Best practices
 - Follow basic PE reason; try to make as much functionality of your website work as possible in HTML/CSS only, then enhance with JS.
+- Try to 'do your JS magic' serverside as much as possibly and serve html to the client
 - Sometimes bugs are appearing across different browsers; fallbacks should work well enough.
+- Fallbackfallbackfallback --> <noscript>?
+- Try to avoid using JS for hamburger menus
+- Just try to avoid using hamburger menus in general, anyways.
 
 
 ## Why do this?
@@ -289,6 +297,7 @@ While the website of Booking.com is somehow still usable
 *****
 
 # Cookies
+Server-side.
 
 ## Examples
 
@@ -297,21 +306,36 @@ While the website of Booking.com is somehow still usable
 
 ****
 ## Best practices
-- Fallback on
+- Make use of other identifiers (ip, etc)
+- Put into queryparam and read server-side
+- Don't make essential functions rely on cookies/LS
 
 
 ## Why do this?
 - Some people specified that they don't want to be tracked (User Settings & preferences)
 
 
-
 ## Tools:
-- 
+- DevTools or browserplugin/settings to turn of cookies.
 
 
 *****
 
 
 # LocalStorage
+Client-side.
 
+## Best practices
+- Also save important data in sessions/cookies
+- Don't put complete datasets into LocalStorage
+- Try to use sessions by default, or other cloud storage to avoid data loss
+
+
+## Why do this?
+- You can't store more than 5mb anyways, and only in strings.
+- Keep in mind that LS isn't very safe; possible to inject data via console
+
+
+## Tools:
+- Browser tools/options (DevTools)
 
