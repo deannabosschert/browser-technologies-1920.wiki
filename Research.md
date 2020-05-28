@@ -76,7 +76,9 @@ Custom font contained the icons needed to describe the categories. Font isn't lo
 - Not every browser will show the font like you intended it to show
 - Content blockers exist
 - Proxy browsers/feature phones exist
-- 
+- Operating systems may display their default fonts instead
+- Screen readers won't read the icons accurately anyways
+- Not every standard/extension may be supported (TFF, WOFF?)
 
 
 ## Tools:
@@ -156,7 +158,7 @@ Turn your custom fonts off;
 - When graphs are displaying, be aware that a legend is usually based on color. Try to make use of patterns or shapes besides color-only as they can be distinguished too, even if the user is color blind.
 - When selecting tickets for a show/performance and having to choose a seat, have the price/kind of seats distinguished by something other than color-only.
 - Check the color contrast of your website with a plugin, website or something along those lines
-
+- Test your website on another screen
 
 ## Why do this?
 - Not everyone sees the same colors in the exact same way
@@ -164,6 +166,7 @@ Turn your custom fonts off;
 - Some e-readers only display in black and white
 - Sunlight shining upon your screen
 - Badly calibrated screens
+- Apple's True Tone might be misbehaving
 
 
 ## Tools:
@@ -185,16 +188,22 @@ Turn your custom fonts off;
 
 ****
 ## Best practices
-- 
-
+- As always, make sure you use neat, semantic HTML so the tab order will appear logical
+- Pay attention to the correct usage of elements like `<a>`, `<button>`, `<input>`, `<select>` etc
+- Don't try to 'fix' stuff with the usage of `tabindex`
+- Apply `:focus` styles in css
+- Don't go for ARIA-labels by default; go for correct coding by default
 
 ## Why do this?
-- 
-
+- Not everyone owns a mouse (or trackpad)
+- Not everyone is able or wants to use a mouse/trackpad
+- Batteries may be empty
+- If I angrily yeet my mouse across the room it would be nice to at least be able to use my pc until I can get a new one
+- Broken arms don't go well with mouse sensitivity
 
 
 ## Tools:
-- 
+- Keyboard
 
 
 ***
@@ -232,6 +241,8 @@ The advertisement is loaded last on the page, what’s remarkable here is that t
 ****
 ## **Best practices**
 - Keep control over what’s loaded first and thus make sure that the critical content is displayed first
+- Work with a Performance Budget
+- Know the HTML parser (recognize blocking requests)
 
 ****
 ## **Why keep this in mind?**
@@ -243,10 +254,10 @@ The advertisement is loaded last on the page, what’s remarkable here is that t
 - Dataroaming abroad
 - Some providers just suck
 
-
 ## **How to test?**
 - Go to the devtools and examine the ‘network’ tab closely (throttling)
 - Go to devtools and run Lighthouse under the ‘audit’ tab
+- Take the train from Hoorn to Amsterdam and make sure to go via Zaandam
 
 
 ## **Tools**
@@ -260,21 +271,34 @@ The advertisement is loaded last on the page, what’s remarkable here is that t
 
 ## Examples
 
-[examples are placed here)
+The website of KLM is quite unusable without JavaScript
 
+![screenshot of KLM site with JS]()
+![screenshot of KLM site without JS]()
+
+
+While the website of Booking.com is somehow still usable
+
+![screenshot of booking.com site with JS]()
+![screenshot of booking.com site without JS]()
 
 ****
 ## Best practices
-- 
+- Follow basic PE reason; try to make as much functionality of your website work as possible in HTML/CSS only, then enhance with JS.
+- Sometimes bugs are appearing across different browsers; fallbacks should work well enough.
 
 
 ## Why do this?
-- 
-
+- I completely turn off JavaScript when I have already read 3 free newspaper articles and want to read a 4th one and usually forget about that when I switch tabs. Sometimes I spend 5 minutes on that other tab clicking on a button that won't work without JS.
+- Koop will definitely turn off JavaScript
+- That are probably the only two cases but it's a good practice to take the possibility into account due to other minor/'edge' cases
+- CDN's, proxies, errors, adblockers, noScript plugin, content blockers etc may mess with your JS
+- Parser will stop at an error anyways so booooooooo
 
 
 ## Tools:
-- 
+- quirksmode.org/js/contents
+- molily.de/javascript-failure
 
 
 ***
@@ -289,11 +313,11 @@ The advertisement is loaded last on the page, what’s remarkable here is that t
 
 ****
 ## Best practices
-- 
+- Fallback on
 
 
 ## Why do this?
-- 
+- Some people specified that they don't want to be tracked (User Settings & preferences)
 
 
 
