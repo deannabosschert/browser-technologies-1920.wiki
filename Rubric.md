@@ -1,5 +1,6 @@
 # [Rubric](https://docs.google.com/spreadsheets/d/1MV3BWwwg_Zz1n-S_qOM4iSm4gA4M6g0xAxGacyaPuac/edit#gid=0) 
 ![screenshot of rubric](https://paper-attachments.dropbox.com/s_020365E363D1ABCA136F11245AC225FC5698215FCFCB7C5E72F7D0269B973916_1583932089938_Screenshot+2020-03-11+at+14.07.55.png)
+![screenshot of rubric](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/rubric.jpg)
 
 
 
