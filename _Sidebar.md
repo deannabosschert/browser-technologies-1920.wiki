@@ -24,3 +24,4 @@
 
 ## &#128200; Evaluatie
 * [Rubric](https://github.com/deannabosschert/browser-technologies-1920/wiki/Rubric)
+* [Rubric breakdown](https://github.com/deannabosschert/browser-technologies-1920/wiki/Rubric-breakdown)
