@@ -1,5 +1,3 @@
-check de images in de folder!!
-
 # Feature Detection
 ## Feature detection
 `<input type=“text inputmode=“numeric” pattern=“[0-9]*”`
