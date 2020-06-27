@@ -50,3 +50,8 @@ Bronnen staan in de wiki.
 Student begrijpt de principes van Progressive Enhancement en hoe je dit kan toepassen. Student gebruikt goede voorbeelden om de principes uit te leggen. 
 
 PE is een strategie (de enige juiste ook 👀 ) voor webdesign. Je begint met bouwen voor de basisfunctionaliteiten, en bouwt dan steeds verder uit. Content & functionality first, enzo.
+
+Je focust dus op de HTML voor de core functionaliteiten en voegt dan de CSS toe als styling. Javascript kan hierna worden toegepast voor interactiviteit en andere dingen. Gelaagdheid! Cascading! Waterval! Zal ik een ppt maken?
+
+Zie het als het maken van een taart: belangrijkste is dat de binnenkant gaar en te vreten is. Daarna maak je het mooi met een coating; chocola, glazuur, marsepein, whatever. Als je het toevallig in huis hebt, kun je er nog sprinkles enzo overheen gooien. Is irrelevant voor de smaal, maar maakt het nét wat leuker!
+
