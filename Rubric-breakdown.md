@@ -71,6 +71,7 @@ Code is niet meer zo rommelig
 ik gebruik een gradient als background, wordt vaak wel maar niet altijd ondersteund, fallback is 1 kleur
 
 rem is ook prima ondersteund, maar voor je oma is alles ook in px te vinden.
+https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units
 
 custom font fallback is implemented naar serif en sans serif
 
