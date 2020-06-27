@@ -5,7 +5,7 @@ Mijn concept voor dit project beschreven en uitgewerkt.
 * [Concept](https://github.com/deannabosschert/browser-technologies-1920/wiki/Concept)
 
 ## &#128467; Procesverslag
-Hierin beschrijf ik wat ik gedaan en geleerd heb en wat ik hiervan vond.
+Hierin beschrijf ik wat ik gedaan heb en houd ik mijn planning bij.
 * [Procesverslag](https://github.com/deannabosschert/browser-technologies-1920/wiki/Logboek)
 
 
