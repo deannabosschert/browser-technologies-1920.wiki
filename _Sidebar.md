@@ -7,7 +7,7 @@
 * [Procesverslag](https://github.com/deannabosschert/browser-technologies-1920/wiki/Logboek)
 
 ## 🔍&#128221;  Research
-#### * [⛲ Progressive Enhancement](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)
+* #### [⛲ Progressive Enhancement](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)
 * * [📸 Images](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#images)
 * * [🅱️ Custom Fonts](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#customfonts)
 * * [👩‍🎨 Color && colorblindness](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#color)
