@@ -10,7 +10,7 @@ Hierin beschrijf ik wat ik gedaan en geleerd heb en wat ik hiervan vond.
 
 
 ## 🔍🗒️  Research
-### * [⛲ Progressive Enhancement](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)
+* ### [⛲ Progressive Enhancement](https://github.com/deannabosschert/browser-technologies-1920/wiki/research)
 * * [📸 Images](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#images)
 * * [🅱️ Custom Fonts](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#customfonts)
 * * [👩‍🎨 Color && colorblindness](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#color)
@@ -19,7 +19,7 @@ Hierin beschrijf ik wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * * [👩‍💻 JavaScript](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#javascript)
 * * [🍪 Cookies](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#cookies)
 * * [🏬 localStorage](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#localstorage)
-#### [👁️ Accessibility guidelines](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#accessibility)
+* #### [👁️ Accessibility guidelines](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#accessibility)
 
 
 ## &#9881;&#128221; Documentatie
