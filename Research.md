@@ -56,7 +56,8 @@ In this chapter we're gonna state a few standard web features that play a big ro
 ## Examples
 
 #### Amount of space images are taking up over the years
-![visual representation of the amount of space images take up over the years](https://github.com/deannabosschert/browser-technologies-1920/blob/master/src/img/documentation/research/images/images_sizes.png)
+![visual representation of the amount of space images take up over the years](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/research/images/images_sizes.png)
+
 
 ## Best practices
 - Make use of the right formats! For each case, make a based choice; PNG, JPEG, SVG, WebP?
@@ -104,9 +105,9 @@ http://stackoverflow.com/questions/2336522/png-vs-gif-vs-jpeg-vs-svg-when-best-t
 #### Icon fonts
 Custom font contained the icons needed to describe the categories. Font isn't loaded and it doesn't look good. A font may be taken offline aswell, you'll never know.
 
-![icon font missing at booking.com](https://github.com/deannabosschert/browser-technologies-1920/blob/master/src/img/documentation/research/custom_fonts/icons_font_missing.png)
+![icon font missing at booking.com](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/research/custom_fonts/icons_font_missing.png)
 
-![icon font missing at gemeente haarlem](https://github.com/deannabosschert/browser-technologies-1920/blob/master/src/img/documentation/research/custom_fonts/icons_font_missing_haarlem.png)
+![icon font missing at gemeente haarlem](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/research/custom_fonts/icons_font_missing_haarlem.png)
 
 ## Best practices
 - Use SVG or PNG for icons
@@ -128,10 +129,10 @@ Custom font contained the icons needed to describe the categories. Font isn't lo
 ## Tools:
 Turn your custom fonts off;
 #### Firefox. mobile
-![screenshot of how to turn of custom fonts for firefox](https://github.com/deannabosschert/browser-technologies-1920/blob/master/src/img/documentation/research/custom_fonts/turn_fonts_off_firefox.png)
+![screenshot of how to turn of custom fonts for firefox](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/research/custom_fonts/turn_fonts_off_firefox.png)
 
 #iOS, mobile
-![screenshot of how to turn of custom fonts for ios](https://github.com/deannabosschert/browser-technologies-1920/blob/master/src/img/documentation/research/custom_fonts/turn_fonts_off_iOS.png)
+![screenshot of how to turn of custom fonts for ios](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/research/custom_fonts/turn_fonts_off_iOS.png)
 
 *****
 
