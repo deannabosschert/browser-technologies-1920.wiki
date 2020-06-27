@@ -46,6 +46,7 @@ http://stackoverflow.com/questions/2336522/png-vs-gif-vs-jpeg-vs-svg-when-best-t
 *****
 
 # Custom fonts
+> Icon fonts, for example, contain icons that probably will be used to describe the categories/index on a webpage. If the font isn't loaded though, it doesn't look good and the icons will probably be displayed as squares or random letters. A font may be taken offline aswell, you'll never know.
 
 ## Examples
 #### Icon fonts
@@ -171,10 +172,7 @@ Turn your custom fonts off;
 
 # Mouse/trackpad
 
-## Examples
-
-[examples are placed here)
-
+> Not everyone is able to use a mouse or the trackpad. One might not own a mouse, trackpad breaks, doesn't have enough stability in their hands for the sensitive movements of the mouse/trackpad. Some just like to use just the keyboard, too.
 
 ## Best practices
 - As always, make sure you use neat, semantic HTML so the tab order will appear logical
@@ -193,7 +191,7 @@ Turn your custom fonts off;
 
 ## Tools:
 - Keyboard
-- Or: head tilt!
+- Or: head tilt! I've tried this one out and it works surprisingly well.
 
 
 *****
@@ -298,11 +296,6 @@ While the website of Booking.com is somehow still usable
 
 # Cookies
 Server-side.
-
-## Examples
-
-[examples are placed here)
-
 
 ****
 ## Best practices
