@@ -4,7 +4,7 @@ This app is for keeping track of my medicine intake.
 I constantly forget if I've taken it and I can't just take another one because it's a high dosage already.
 It's a common issue among people with the similar disorder/disability so I figured it would be useful for future usage.
 
-![homepage](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/screenshot_homepage.png)
+![homepage](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/screenshot_homepage.jpg)
 
 The user can:
 * Add a dose
