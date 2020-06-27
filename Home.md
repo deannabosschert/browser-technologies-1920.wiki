@@ -19,6 +19,8 @@ Hierin beschrijf ik wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * * [👩‍💻 JavaScript](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#javascript)
 * * [🍪 Cookies](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#cookies)
 * * [🏬 localStorage](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#localstorage)
+#### [👁️ Accessibility guidelines](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#accessibility
+
 
 ## &#9881;&#128221; Documentatie
 * [Tech(stack)](https://github.com/deannabosschert/template/wiki/tech): wat is [iets uit de techstack]?
