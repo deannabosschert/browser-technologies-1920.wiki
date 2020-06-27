@@ -41,4 +41,7 @@ Homepage && Add dose (when user clicks on '+')
 Add dose (when user clicks on '+') 
 
 ![add dose-popup](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/screen_addDose_v1.jpg)
+
+It all started with something like this:
+![screenshot of first ugly sketch](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/sketch_1.png)
 </details>
