@@ -23,11 +23,11 @@ Zie project folder.
 
 
 # Opdracht 3: vervolg
-> Student kan de core functionaliteit van een use case doorgronden
+## Student kan de core functionaliteit van een use case doorgronden
 Ik heb een set wireframes gemaakt en iteraties gemaakt hierin.
 Basisfunctionaliteit is het kunnen invoeren van een dosis, met tijd en hoeveelheid.
 
-> Toegankelijkheid: De user experience is goed
+## Toegankelijkheid: De user experience is goed
 Ik heb rekening gehouden met b.v. kleurenblinden, slechtzienden of fel zonlicht. Het contrast is hoog genoeg. 
 
 De letters zijn groot genoeg. De interactie en flow zijn duidelijk.
@@ -38,7 +38,7 @@ Er is getest op mobiel en met de kleurenblindheid-filter
 > Verschillende toegankelijkheidprincipes zijn uitbundig onderzocht, getest en verbeterd.
 Zie wiki voor onderzoek
 
-> Readme: In de beschrijving van het project staat een probleemdefinitie, hoe het probleem is opgelost en een uitleg van de code.
+## Readme: In de beschrijving van het project staat een probleemdefinitie, hoe het probleem is opgelost en een uitleg van de code.
 Er staat een beschrijving van de core functionaliteit en hoe dit is opgelost.
 Er staat een voorbeeld van hoe de inkomende data wordt behandeld.
 Er staat een table of contents in en alles is op chronologische volgorde. Onderzoek is in de Wiki geplaatst.
@@ -46,8 +46,8 @@ Er staat een table of contents in en alles is op chronologische volgorde. Onderz
 > De functional/reliable, usable en pleasurable laag zijn beschreven. Hoe PE is toegepast is duidelijk uitgelegd.  Gebruikte features zijn beschreven en met behulp van bronnen onderzocht. "
 Bronnen staan in de wiki.
 
-> Student kan uitleggen wat Progressive enhancement is. 
-Student begrijpt de principes van Progressive Enhancement en hoe je dit kan toepassen. Student gebruikt goede voorbeelden om de principes uit te leggen. 
+## Student kan uitleggen wat Progressive enhancement is. 
+> Student begrijpt de principes van Progressive Enhancement en hoe je dit kan toepassen. Student gebruikt goede voorbeelden om de principes uit te leggen. 
 
 PE is een strategie (de enige juiste ook 👀 ) voor webdesign. Je begint met bouwen voor de basisfunctionaliteiten, en bouwt dan steeds verder uit. Content & functionality first, enzo.
 
@@ -55,3 +55,17 @@ Je focust dus op de HTML voor de core functionaliteiten en voegt dan de CSS toe 
 
 Zie het als het maken van een taart: belangrijkste is dat de binnenkant gaar en te vreten is. Daarna maak je het mooi met een coating; chocola, glazuur, marsepein, whatever. Als je het toevallig in huis hebt, kun je er nog sprinkles enzo overheen gooien. Is irrelevant voor de smaal, maar maakt het nét wat leuker!
 
+## Student laat zien hoe Progressive Enhancement toe te passen in Web Development
+Code is niet meer zo rommelig
+> De demo is keurig opgebouwd in 3 lagen, volgens het principe van PE. HTML werkt goed zonder JS (en CSS) en is goed semantisch. Er zijn nog enkele (kleine) issues in de code . 
+
+## Student kan uitleggen wat Feature detection is.
+> Student begrijpt de principes van Feature Detection en hoe je dit kan toepassen.  Student kan voorbeelden noemen van hoe Feature detection werkt en wat fallback is. 
+
+
+## Student laat zien hoe Feature Detection kan worden toegepast in Web Development
+> Te weinig feature detection of het ontbreekt. Fallback op features zijn niet goed door- gedacht. User agent sniffing. Er zijn dependencies zonder fallback. Er is niet (goed) getest op verschillende browsers. Er worden features gebruikt die zelf ook weer een fallback nodig hebben. 
+
+> De verschillende functionaliteiten worden getoond als een browser een gebruikte feature niet ondersteunt. Feature Detection ontbreekt op sommige plekken waardoor error zouden kunnen ontstaan in (oude) browsers. Er zijn nog enkele (kleine) issues in de code die verbeterd kunnen worden. 
+
+> Er zijn nauwelijks tot geen issues in de code te vinden. De functionaleiten zijn in detail uitgewerkt, met feature detetcion en fallbacks. Er is goed getest en goede code geschreven die het doet in 'alle' browsers.
