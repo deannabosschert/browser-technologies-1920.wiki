@@ -86,4 +86,7 @@ Niet helemaal.
 
 
 > Assessment: Ik wil kunnen aangeven hoeveel en wannneer ik mijn medicatie heb genomen, en dit terug kunnen zien in een weekoverzicht.
-  
+
+# Inclusive Design
+![screenshot of note 1](https://github.com/deannabosschert/browser-technologies-1920/tree/master/src/img/note_1.png)
+![screenshot of note 2](https://github.com/deannabosschert/browser-technologies-1920/tree/master/src/img/note_2.png)
