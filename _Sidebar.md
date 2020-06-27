@@ -16,6 +16,7 @@
 * * [👩‍💻 JavaScript](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#javascript)
 * * [🍪 Cookies](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#cookies)
 * * [🏬 localStorage](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#localstorage)
+#### [👁️ Accessibility guidelines](https://github.com/deannabosschert/browser-technologies-1920/wiki/research#accessibility)
 
 ## &#9881;🗒️Documentation
 * [Aantekeningen colleges](https://github.com/deannabosschert/browser-technologies-1920/wiki/Aantekeningen-colleges)
