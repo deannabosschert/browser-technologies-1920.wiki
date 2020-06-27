@@ -1,4 +1,57 @@
 # * ⛲ Progressive Enhancement *
+In this chapter we're gonna state a few standard web features that play a big role in web accessibility and performance.
+
+## <strong>Table of Contents</strong>
+  <!-- toc -->
+- [* ⛲ Progressive Enhancement *](#----progressive-enhancement--)
+- [📸 Images](#images)
+  * [Examples](#examples)
+      - [Amount of space images are taking up over the years](#amount-of-space-images-are-taking-up-over-the-years)
+  * [Best practices](#best-practices)
+  * [Why do this?](#why-do-this-)
+  * [Tools](#tools-)
+- [🅱️ Custom fonts](#custom-fonts)
+  * [Examples](#examples-1)
+      - [Icon fonts](#icon-fonts)
+  * [Best practices](#best-practices-1)
+  * [Why do this?](#why-do-this--1)
+  * [Tools](#tools--1)
+      - [Firefox. mobile](#firefox-mobile)
+- [👩‍🎨 Color && Colorblindness](#color----colorblindness)
+- [Color](#color)
+  * [Examples: graphs, maps, titles and games](#examples--graphs--maps--titles-and-games)
+  * [Desktop](#desktop)
+  * [Mobile](#mobile)
+  * [Best practices](#best-practices-2)
+  * [Why do this?](#why-do-this--2)
+  * [Tools](#tools--2)
+- [🖱️ Mouse/trackpad](#mouse-trackpad)
+  * [Best practices](#best-practices-3)
+  * [Why do this?](#why-do-this--3)
+  * [Tools](#tools--3)
+- [📶 Broadband](#broadband)
+  * [Examples: image loading](#examples--image-loading)
+  * [Unsplash](#unsplash)
+  * [Metronieuws](#metronieuws)
+  * [Best practices](#--best-practices--)
+  * [Why keep this in mind?](#--why-keep-this-in-mind---)
+  * [How to test?](#--how-to-test---)
+  * [Tools](#--tools--)
+- [👩‍💻 Javascript](#javascript)
+  * [Examples](#examples-2)
+  * [Best practices](#best-practices-4)
+  * [Why do this?](#why-do-this--4)
+  * [Tools](#tools--4)
+- [🍪 Cookies](#cookies)
+  * [Best practices](#best-practices-5)
+  * [Why do this?](#why-do-this--5)
+  * [Tools](#tools--5)
+- [🏬 LocalStorage](#localstorage)
+  * [Best practices](#best-practices-6)
+  * [Why do this?](#why-do-this--6)
+  * [Tools](#tools--6)
+
+<!-- tocstop -->
 
 # Images
 ## Examples
