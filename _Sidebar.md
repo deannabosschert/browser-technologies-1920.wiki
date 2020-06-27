@@ -20,7 +20,7 @@
 
 ## &#9881;🗒️Documentation
 * [Aantekeningen colleges](https://github.com/deannabosschert/browser-technologies-1920/wiki/Aantekeningen-colleges)
-* [&#128451; Tech(stack)](https://github.com/deannabosschert/browser-technologies-1920/wiki/tech)
+* [&#128451; Tech(stack)](https://github.com/deannabosschert/browser-technologies-1920/wiki/techstack)
 
 ## &#128200; Evaluatie
 * [Rubric](https://github.com/deannabosschert/browser-technologies-1920/wiki/Rubric)
