@@ -23,9 +23,11 @@ Hierin beschrijf ik wat ik gedaan en geleerd heb en wat ik hiervan vond.
 
 
 ## &#9881;&#128221; Documentatie
-* [Tech(stack)](https://github.com/deannabosschert/template/wiki/tech): wat is [iets uit de techstack]?
+* [&#128451; Tech(stack)](https://github.com/deannabosschert/browser-technologies-1920/wiki/%F0%9F%97%83-Tech(stack)): wat is [iets uit de techstack]?
+
 * [Aantekeningen colleges](https://github.com/deannabosschert/browser-technologies-1920/wiki/Aantekeningen-colleges)
 
 ## &#128200; Evaluatie
 Hoe is dit project verlopen en voldoet dit aan een voldoende volgens de rubric?
 * [Rubric](https://github.com/deannabosschert/browser-technologies-1920/wiki/Rubric)
+* [Rubric breakdown](https://github.com/deannabosschert/browser-technologies-1920/wiki/Rubric-breakdown)
