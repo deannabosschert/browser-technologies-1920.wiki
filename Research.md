@@ -18,7 +18,6 @@ In this chapter we're gonna state a few standard web features that play a big ro
   * [Tools](#tools--1)
       - [Firefox. mobile](#firefox-mobile)
 - [👩‍🎨 Color && Colorblindness](#color----colorblindness)
-- [Color](#color)
   * [Examples: graphs, maps, titles and games](#examples--graphs--maps--titles-and-games)
   * [Desktop](#desktop)
   * [Mobile](#mobile)
@@ -138,8 +137,6 @@ Turn your custom fonts off;
 
 
 # Color && Colorblindness
-
-# Color
 ## Examples: graphs, maps, titles and games
 ## Desktop
 
