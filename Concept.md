@@ -1,15 +1,22 @@
 # &#128203; Concept
 
 This app is for keeping track of my medicine intake.
+I constantly forget if I've taken it and I can't just take another one because it's a high dosage already.
+It's a common issue among people with the similar disorder/disability so I figured it would be useful for future usage.
+
 ![homepage](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/screenshot_homepage.png)
 
+The user can:
+* Add a dose
+* List the name of the dose, including. the date, time and amount.
+* View a list of the previous doses.
 
-De gebruiker kan:
-* Een dosis toevoegen, en daarbij de naam, datum+tijd en hoeveelheid aangeven
-* Lijst van de ingevoerde dosissen bekijken
+## Wireframes/sketches
+So, I can't draw. Not at all.
+That's why I bought an iPad.
+I made the first version in Notability, it's basically a sketchnoting app and also great for sketches like this.
+The second version I made with a prototyping tool.
 
-
-## Wireframes
 ### Version 2.0
 Homepage && Add dose (when user clicks on '+')
 ![homepage](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/wireframes_v2.png)
