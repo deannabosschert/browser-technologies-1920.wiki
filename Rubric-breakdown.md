@@ -1,7 +1,7 @@
 # Opdracht 1
 > Onderzoek minimaal twee ‘enhancements’. Dat betekent uitvogelen wat het voor impact heeft op de sites die je kent en normaal gebruikt. Zoek uit welke problemen ze kunnen veroorzaken (verzamel cijfers, meningen, ervaringen). Zoek uit hoe je dit kunt testen (hoe kun je een feature ‘uit zetten’). Beschrijf hoe je dit kan verbeteren.		
 
-Zie wiki.
+Zie [wiki: PE](https://github.com/deannabosschert/browser-technologies-1920/wiki/research).
 
 # Opdracht 2
 > Pas Progressive enhancement toe op een bestaande app/website. Check de site op de 8 features van opdracht 1.1 en verbeter de code waar mogelijk.
@@ -13,7 +13,7 @@ Zie wiki.
 > Maak een demo op basis van een use case. Zorg dat alle gebruikers, met alle browsers, in iedere context minimaal de core functionaliteit te zien/horen/voelen krijgen.
 
 > Bouw je demo in 3 lagen, volgens het principe van Progressive Enhancement.
-Zie project folder.
+Zie [project folder](https://github.com/deannabosschert/browser-technologies-1920).
 
 > Gebruik als enhanced feature een (hippe, innovatieve, vooruitstrevende) Browser Technologie die je gaat onderzoeken op functionaliteit, toegankelijkheid en (browser) ondersteuning.
 
