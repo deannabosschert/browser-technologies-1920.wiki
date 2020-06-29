@@ -45,3 +45,6 @@ Add dose (when user clicks on '+')
 It all started with something like this:
 ![screenshot of first ugly sketch](https://github.com/deannabosschert/browser-technologies-1920/blob/master/public/img/documentation/sketch_1.png)
 </details>
+
+### Version 0.9
+![giphy of sketch](https://media.giphy.com/media/Q80wKRnMfBA1mnmaVZ/giphy.gif)
