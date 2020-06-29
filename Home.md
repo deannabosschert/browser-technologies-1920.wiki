@@ -1,11 +1,11 @@
-In deze wiki kun je het volgende vinden:
+In this wiki you'll find the following:
 
 ## &#128203; Het concept
-Mijn concept voor dit project beschreven en uitgewerkt.
+Mijn concept for this project written down, description && sketches.
 * [Concept](https://github.com/deannabosschert/browser-technologies-1920/wiki/Concept)
 
 ## &#128467; Procesverslag
-Hierin beschrijf ik wat ik gedaan heb en houd ik mijn planning bij.
+Here, I'll keep track of my current planning.
 * [Procesverslag](https://github.com/deannabosschert/browser-technologies-1920/wiki/Logboek)
 
 
