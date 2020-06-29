@@ -23,9 +23,10 @@ Hierin beschrijf ik wat ik gedaan heb en houd ik mijn planning bij.
 
 
 ## &#9881;&#128221; Documentatie
+* [🖊️ Aantekeningen colleges](https://github.com/deannabosschert/browser-technologies-1920/wiki/Aantekeningen-colleges)
 * [&#128451; Tech(stack)](https://github.com/deannabosschert/browser-technologies-1920/wiki/%F0%9F%97%83-Tech(stack)): wat is [iets uit de techstack]?
+* [👍 Best Practices](https://github.com/deannabosschert/browser-technologies-1920/wiki/best-practices)
 
-* [Aantekeningen colleges](https://github.com/deannabosschert/browser-technologies-1920/wiki/Aantekeningen-colleges)
 
 ## &#128200; Evaluatie
 Hoe is dit project verlopen en voldoet dit aan een voldoende volgens de rubric?
