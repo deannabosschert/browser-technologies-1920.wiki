@@ -82,5 +82,6 @@ ik gebruik ES6 maar is soms nog te nieuw; vandaar dat ik var gebruik
 
 localstorage met fallback
 
+stukje over AJAX
 
 > Er zijn nauwelijks tot geen issues in de code te vinden. De functionaliteiten zijn in detail uitgewerkt, met feature detetcion en fallbacks. Er is goed getest en goede code geschreven die het doet in 'alle' browsers.
