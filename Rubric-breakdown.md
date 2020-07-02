@@ -63,6 +63,19 @@ Code is niet meer zo rommelig
 
 > De verschillende functionaliteiten worden getoond als een browser een gebruikte feature niet ondersteunt. Feature Detection ontbreekt op sommige plekken waardoor error zouden kunnen ontstaan in (oude) browsers. Er zijn nog enkele (kleine) issues in de code die verbeterd kunnen worden. 
 
+Getest op oa Firefox, android, windows:
+![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593691959223_Screenshot+2020-07-02+at+14.11.49.png)
+![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593691959248_Screenshot+2020-07-02+at+14.11.40+1.png)
+
+<details>
+  <summary><strong>Screenshots Android- Chrome</strong> (beetje groot, click to expand)</summary>
+
+![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593692251009_file.jpeg)
+
+![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593692260755_file.jpeg)
+</details>
+
+
 ### CSS
 - Ik gebruik een gradient als background, wordt vaak wel maar niet altijd ondersteund, fallback is 1 kleur
 
