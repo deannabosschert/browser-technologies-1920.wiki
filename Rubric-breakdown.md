@@ -22,8 +22,10 @@ Ik heb rekening gehouden met b.v. kleurenblinden, slechtzienden of fel zonlicht.
 
 De letters zijn groot genoeg. De interactie en flow zijn duidelijk.
 Er is getest op mobiel en met de kleurenblindheid-filter
-![screenshot van monochrome site]()
-![screenshot van mobiel]()
+![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593691315671_Screenshot+2020-07-02+at+14.01.52.png)
+
+![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593691326617_Screenshot+2020-07-02+at+13.47.23.png)
+
 
 > Verschillende toegankelijkheidprincipes zijn uitbundig onderzocht, getest en verbeterd.
 Zie wiki voor onderzoek
