@@ -1,14 +1,7 @@
-# Opdracht 1
+# Opdrachten
 > Onderzoek minimaal twee ‘enhancements’. Dat betekent uitvogelen wat het voor impact heeft op de sites die je kent en normaal gebruikt. Zoek uit welke problemen ze kunnen veroorzaken (verzamel cijfers, meningen, ervaringen). Zoek uit hoe je dit kunt testen (hoe kun je een feature ‘uit zetten’). Beschrijf hoe je dit kan verbeteren.		
 
-Zie [wiki: PE](https://github.com/deannabosschert/browser-technologies-1920/wiki/research).
-
-# Opdracht 2
-> Pas Progressive enhancement toe op een bestaande app/website. Check de site op de 8 features van opdracht 1.1 en verbeter de code waar mogelijk.
-> Test de site op het Device Lab en laat de site voorlezen door een screenreader.
-> Beschrijf de problemen die je hebt gevonden, hoe je die hebt opgelost, of hoe je dit zou oplossen (met todo’s) als je genoeg tijd en budget zou hebben 		
-
-# Opdracht 3
+Zie [wiki: PE](https://github.com/deannabosschert/browser-technologies-1920/wiki/research).		
 
 > Maak een demo op basis van een use case. Zorg dat alle gebruikers, met alle browsers, in iedere context minimaal de core functionaliteit te zien/horen/voelen krijgen.
 
@@ -19,10 +12,7 @@ Zie [project folder](https://github.com/deannabosschert/browser-technologies-192
 
 > Beschrijf de feature(s)/Browser Technologies, welke browser de feature(s) wel/niet ondersteunen, en de accessibility issues die zijn onderzocht. 		
 
-
-
-
-# Opdracht 3: vervolg
+# Projectvereisten
 ## Student kan de core functionaliteit van een use case doorgronden
 Ik heb een set wireframes gemaakt en iteraties gemaakt hierin.
 Basisfunctionaliteit is het kunnen invoeren van een dosis, met tijd en hoeveelheid.
@@ -68,20 +58,17 @@ Code is niet meer zo rommelig
 
 > De verschillende functionaliteiten worden getoond als een browser een gebruikte feature niet ondersteunt. Feature Detection ontbreekt op sommige plekken waardoor error zouden kunnen ontstaan in (oude) browsers. Er zijn nog enkele (kleine) issues in de code die verbeterd kunnen worden. 
 
-ik gebruik een gradient als background, wordt vaak wel maar niet altijd ondersteund, fallback is 1 kleur
+- Ik gebruik een gradient als background, wordt vaak wel maar niet altijd ondersteund, fallback is 1 kleur
 
-rem is ook prima ondersteund, maar voor je oma is alles ook in px te vinden.
-https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units
+- rem is ook prima ondersteund, maar voor je oma die IE7 gebruikt is alles ook in px te vinden. (https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units)
 
-custom font fallback is implemented naar serif en sans serif
+- Custom font fallback is implemented naar fonts die vaak al aanwezig zijn op de pc van de client, en anders naar serif en sans serif
 
-leuke css animatie?
 
-javascript:
-ik gebruik ES6 maar is soms nog te nieuw; vandaar dat ik var gebruik
+### Javascript:
+- Ik gebruik ES6 maar is soms nog te nieuw; vandaar dat ik client-side `var` gebruik in plaats van `const` 
+- LocalStorage met fallback
+- Ik gebruik client-side getElementByID; dit is ouder en wordt beter ondersteund
 
-localstorage met fallback
-
-stukje over AJAX
 
 > Er zijn nauwelijks tot geen issues in de code te vinden. De functionaliteiten zijn in detail uitgewerkt, met feature detetcion en fallbacks. Er is goed getest en goede code geschreven die het doet in 'alle' browsers.
