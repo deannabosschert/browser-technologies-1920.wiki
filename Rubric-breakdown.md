@@ -21,8 +21,10 @@ Basisfunctionaliteit is het kunnen invoeren van een dosis, met tijd en hoeveelhe
 Ik heb rekening gehouden met b.v. kleurenblinden, slechtzienden of fel zonlicht. Het contrast is hoog genoeg. 
 
 De letters zijn groot genoeg. De interactie en flow zijn duidelijk.
-Er is getest op mobiel en met de kleurenblindheid-filter
-![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593691315671_Screenshot+2020-07-02+at+14.01.52.png)
+Er is getest met de kleurenblindheid-filter en de letters zijn ruim genomen.
+![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593691673117_Screenshot+2020-07-02+at+14.07.48.png)
+
+![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593691684654_Screenshot+2020-07-02+at+14.07.59.png)
 
 
 > Verschillende toegankelijkheidprincipes zijn uitbundig onderzocht, getest en verbeterd.
