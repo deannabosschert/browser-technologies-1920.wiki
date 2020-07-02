@@ -28,12 +28,15 @@ Er is getest met de kleurenblindheid-filter en de letters zijn ruim genomen.
 
 
 > Verschillende toegankelijkheidprincipes zijn uitbundig onderzocht, getest en verbeterd.
+
 Zie wiki voor onderzoek
 
 ## Readme: In de beschrijving van het project staat een probleemdefinitie, hoe het probleem is opgelost en een uitleg van de code.
 Er staat een beschrijving van de core functionaliteit en hoe dit is opgelost.
 Er staat een voorbeeld van hoe de inkomende data wordt behandeld.
 Er staat een table of contents in en alles is op chronologische volgorde. Onderzoek is in de Wiki geplaatst.
+
+Bovenstaande klopt allemaal.
 
 > De functional/reliable, usable en pleasurable laag zijn beschreven. Hoe PE is toegepast is duidelijk uitgelegd.  Gebruikte features zijn beschreven en met behulp van bronnen onderzocht. "
 Bronnen staan in de wiki.
@@ -53,13 +56,14 @@ Code is niet meer zo rommelig
 
 ## Student kan uitleggen wat Feature detection is.
 > Student begrijpt de principes van Feature Detection en hoe je dit kan toepassen.  Student kan voorbeelden noemen van hoe Feature detection werkt en wat fallback is. 
-
+ Staan veel voorbeelden in de wiki, maar ook hieronder in hoe ik het heb toegepast.
 
 ## Student laat zien hoe Feature Detection kan worden toegepast in Web Development
 > Te weinig feature detection of het ontbreekt. Fallback op features zijn niet goed door- gedacht. User agent sniffing. Er zijn dependencies zonder fallback. Er is niet (goed) getest op verschillende browsers. Er worden features gebruikt die zelf ook weer een fallback nodig hebben. 
 
 > De verschillende functionaliteiten worden getoond als een browser een gebruikte feature niet ondersteunt. Feature Detection ontbreekt op sommige plekken waardoor error zouden kunnen ontstaan in (oude) browsers. Er zijn nog enkele (kleine) issues in de code die verbeterd kunnen worden. 
 
+### CSS
 - Ik gebruik een gradient als background, wordt vaak wel maar niet altijd ondersteund, fallback is 1 kleur
 
 - rem is ook prima ondersteund, maar voor je oma die IE7 gebruikt is alles ook in px te vinden. (https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units)
