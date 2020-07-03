@@ -32,3 +32,4 @@ Here, I'll keep track of my current planning.
 Hoe is dit project verlopen en voldoet dit aan een voldoende volgens de rubric?
 * [Rubric](https://github.com/deannabosschert/browser-technologies-1920/wiki/Rubric)
 * [Rubric breakdown](https://github.com/deannabosschert/browser-technologies-1920/wiki/Rubric-breakdown)
+* [Browser test samples](https://github.com/deannabosschert/browser-technologies-1920/wiki/Browser-Testing)
