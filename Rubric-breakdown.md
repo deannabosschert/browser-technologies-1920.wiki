@@ -50,6 +50,8 @@ Je focust dus op de HTML voor de core functionaliteiten en voegt dan de CSS toe 
 
 Zie het als het maken van een taart: belangrijkste is dat de binnenkant gaar en te vreten is. Daarna maak je het mooi met een coating; chocola, glazuur, marsepein, whatever. Als je het toevallig in huis hebt, kun je er nog sprinkles enzo overheen gooien. Is irrelevant voor de smaal, maar maakt het nét wat leuker!
 
+Ik vond bovenstaand voorbeeld overigens vet goed verzonnen van mezelf maar ik zocht net naar afbeeldingen over PE en het tweede resultaat ging over hetzelfde..
+
 ## Student laat zien hoe Progressive Enhancement toe te passen in Web Development
 Code is niet meer zo rommelig
 > De demo is keurig opgebouwd in 3 lagen, volgens het principe van PE. HTML werkt goed zonder JS (en CSS) en is goed semantisch. Er zijn nog enkele (kleine) issues in de code . 
