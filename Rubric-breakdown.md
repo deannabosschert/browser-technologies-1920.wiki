@@ -6,6 +6,7 @@ Zie [wiki: PE](https://github.com/deannabosschert/browser-technologies-1920/wiki
 > Maak een demo op basis van een use case. Zorg dat alle gebruikers, met alle browsers, in iedere context minimaal de core functionaliteit te zien/horen/voelen krijgen.
 
 > Bouw je demo in 3 lagen, volgens het principe van Progressive Enhancement.
+
 Zie [project folder](https://github.com/deannabosschert/browser-technologies-1920).
 
 > Gebruik als enhanced feature een (hippe, innovatieve, vooruitstrevende) Browser Technologie die je gaat onderzoeken op functionaliteit, toegankelijkheid en (browser) ondersteuning.
