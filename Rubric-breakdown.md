@@ -65,7 +65,7 @@ Code is niet meer zo rommelig
 
 > De verschillende functionaliteiten worden getoond als een browser een gebruikte feature niet ondersteunt. Feature Detection ontbreekt op sommige plekken waardoor error zouden kunnen ontstaan in (oude) browsers. Er zijn nog enkele (kleine) issues in de code die verbeterd kunnen worden. 
 
-Getest op oa Firefox, android, windows:
+Getest op oa Firefox, android, windows, zie subpagina:
 ![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593691959223_Screenshot+2020-07-02+at+14.11.49.png)
 ![](https://paper-attachments.dropbox.com/s_E738BB6FFB4AEB2B6A43933E987688AE3C38F02D76F07524B4E0AA9AC643E50F_1593691959248_Screenshot+2020-07-02+at+14.11.40+1.png)
 
@@ -78,18 +78,35 @@ Getest op oa Firefox, android, windows:
 </details>
 
 
-### CSS
-- Ik gebruik een gradient als background, wordt vaak wel maar niet altijd ondersteund, fallback is 1 kleur
+**CSS**
 
-- rem is ook prima ondersteund, maar voor je oma die IE7 gebruikt is alles ook in px te vinden. (https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units)
+- Ik gebruik een gradient als background, wordt vaak wel maar niet altijd ondersteund, fallback is 1 kleur
+![](https://paper-attachments.dropbox.com/s_6F5F5C3914B9B710EE6E207362D611A6BB7512E00F488CE37237A8F22CC69447_1593777586221_Screenshot+2020-07-03+at+13.59.42.png)
+
+
+- rem is ook prima ondersteund, maar voor je oma die IE7 gebruikt is alles ook in px te vinden. ([https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units))
+![](https://paper-attachments.dropbox.com/s_6F5F5C3914B9B710EE6E207362D611A6BB7512E00F488CE37237A8F22CC69447_1593777632539_Screenshot+2020-07-03+at+14.00.29.png)
+
+![](https://paper-attachments.dropbox.com/s_6F5F5C3914B9B710EE6E207362D611A6BB7512E00F488CE37237A8F22CC69447_1593777711302_Screenshot+2020-07-03+at+14.01.47.png)
 
 - Custom font fallback is implemented naar fonts die vaak al aanwezig zijn op de pc van de client, en anders naar serif en sans serif
+![](https://paper-attachments.dropbox.com/s_6F5F5C3914B9B710EE6E207362D611A6BB7512E00F488CE37237A8F22CC69447_1593777736300_Screenshot+2020-07-03+at+14.02.11.png)
 
 
-### Javascript:
-- Ik gebruik ES6 maar is soms nog te nieuw; vandaar dat ik client-side `var` gebruik in plaats van `const` 
+**Javascript:**
+
+- Ik gebruik ES6 maar is soms nog te nieuw; vandaar dat ik client-side `var` gebruik in plaats van `const`
+![](https://paper-attachments.dropbox.com/s_6F5F5C3914B9B710EE6E207362D611A6BB7512E00F488CE37237A8F22CC69447_1593777754939_Screenshot+2020-07-03+at+14.02.30.png)
+
 - LocalStorage met fallback
-- Ik gebruik client-side getElementByID; dit is ouder en wordt beter ondersteund
+![](https://paper-attachments.dropbox.com/s_6F5F5C3914B9B710EE6E207362D611A6BB7512E00F488CE37237A8F22CC69447_1593777771049_Screenshot+2020-07-03+at+14.02.47.png)
+
+- Ik gebruik client-side getElementByID; dit is ouder en wordt nét wat meer ondersteund.
+![](https://paper-attachments.dropbox.com/s_6F5F5C3914B9B710EE6E207362D611A6BB7512E00F488CE37237A8F22CC69447_1593777824382_Screenshot+2020-07-03+at+14.03.27.png)
+![](https://paper-attachments.dropbox.com/s_6F5F5C3914B9B710EE6E207362D611A6BB7512E00F488CE37237A8F22CC69447_1593777824391_Screenshot+2020-07-03+at+14.03.13.png)
+
+
+
 
 
 > Er zijn nauwelijks tot geen issues in de code te vinden. De functionaliteiten zijn in detail uitgewerkt, met feature detetcion en fallbacks. Er is goed getest en goede code geschreven die het doet in 'alle' browsers.
